@@ -1,28 +1,25 @@
-# Booking.com-booking-Analysis-EDA-using-Python
+# Hotel booking analysis
 
-In this Capstone Project on Exploratory data analysis, the prime aim has been to understand all the key concepts taught in Python modules and to use tools like Python coding, pandas libraries, and data visualization libraries to extract, analyze, and gain insight into the given hotel bookings CSV dataset from the timeline 2015-2017. 
+**Python · pandas · Jupyter Notebook · Exploratory data analysis**
 
-Additionally, we have analyzed the data to understand the best time of year to book a hotel room, and the optimal length of stay to get the best daily rate. What if you wanted to predict whether or not a hotel was likely to receive a disproportionately high number of special requests? 
-Factors governing cancellation of bookings?
+How does booking demand vary by season, hotel type and length of stay? This capstone project explores **119,390 records and 32 columns** from 2015–2017.
 
-Our approach to solving these problems was as follows.
+[Open the analysis notebook](Anshul___Hotel_Booking_Analysis.ipynb) · [Download the source workbook](Hotel%20Bookings%20Dataset%20%282%29.xlsx)
 
-•	Loading the data from the drive into the data frame.
-•	Cleaning the data frame
-•	Data Analysis using Pandas library
-•	Data Wrangling and Visualization
+## Findings
 
-The dataset consists of 119390 rows and 32 columns.
-Initially, we mounted our drive into the Collab notebook, and using the pandas library we successfully read the given CSV file. The next step was data cleaning and removing all the duplicate rows and outliers from the data. we have also handled the missing values, converted the columns to appropriate data, and added some useful columns from the data.
+| Observation from the analysis | What to investigate next |
+| --- | --- |
+| Roughly 60% of bookings were for the city hotel and 40% for the resort. | Compare room nights and revenue before making a capacity decision. |
+| August had the most bookings and December the fewest. | Compare months with equal coverage across years and check the effect of cancellations. |
+| About one quarter of stays were for one night. | Break down average daily rates by hotel type and length of stay. |
 
-Thereafter, we used various data wrangling techniques and different data visualization plots to get insight into our dataset and tried to come up with useful conclusions for various exploratory data analysis problems. 
+## Method
 
-Some of our important conclusions and results from our exploratory data analysis were as follows
+We used pandas to inspect missing values, correct data types, review duplicates and outliers, and derive fields for analysis. We then compared booking patterns across guest groups and examined cancellations and special requests.
 
-•	Nearly 60% of guests prefer City Hotel and only 40% of guests prefer Resort Hotel while booking.
-•	Most of the customers come in August and we can see the least customers in December
-•	Most bookings are done by couples. Hence providing good deals for couples can increase the number of bookings
-•	 The reason behind hotel booking cancellation is due to the availability of car parking space.
-•	The number of days stay preferred by the most number of customers is 1 day with nearly 25% secondly, the preferred no. of days stay is 3 days.
-•	If the number of adult guests is 3 and if the number of kids is 1 or 3, then we can expect the highest number of special requests.
+**Interpretation.** Reservations measure booking demand. To estimate occupied room nights, exclude cancelled bookings and account for length of stay. An association between parking requests and cancellations does not establish causation.
 
+## Reproduce the analysis
+
+Open the hotel notebook in Jupyter or Colab. Update the original Drive path to your local dataset. The repository provides an Excel workbook, so use `pandas.read_excel` if loading it directly instead of a CSV export. Check the input dimensions before running the cleaning steps.
