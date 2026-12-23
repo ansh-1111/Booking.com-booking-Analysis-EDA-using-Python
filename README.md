@@ -1,4 +1,4 @@
-# Hotel booking analysis
+# Hotel Booking Analysis | Python & pandas
 
 **Python · pandas · Jupyter Notebook · Exploratory data analysis**
 
